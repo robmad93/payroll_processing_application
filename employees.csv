@@ -1,0 +1,11 @@
+employee_id,name,pps_number,department,hourly_rate,prsi_class
+1001,John Smith,1234567A,IT,15.50,A
+1002,Jane Doe,2345678B,HR,16.00,A
+1003,Michael Murphy,3456789C,Finance,18.25,A
+1004,Sarah O'Brien,4567890D,Marketing,17.50,A
+1005,David Kelly,5678901E,Sales,15.75,A
+1006,Emma Walsh,6789012F,Operations,16.80,A
+1007,Patrick Byrne,7890123G,IT,19.00,A
+1008,Aoife Ryan,8901234H,Finance,18.00,A
+1009,Conor Doyle,9012345I,HR,15.90,A
+1010,Laura Brennan,0123456J,Marketing,17.25,A
